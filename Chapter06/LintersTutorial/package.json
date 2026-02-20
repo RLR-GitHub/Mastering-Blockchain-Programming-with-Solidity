@@ -9,14 +9,14 @@
   "dependencies": {
     "bignumber.js": "^8.1.1",
     "chai": "^4.2.0",
-    "openzeppelin-solidity": "2.1.1"
+    "openzeppelin-solidity": "4.8.1"
   },
   "repository": {
     "type": "git",
     "url": "git://github.com/PacktPublishing/Mastering-Solidity.git"
   },
   "devDependencies": {
-    "solidity-coverage": "^0.5.11"
+    "solidity-coverage": "^0.8.17"
   },
   "scripts": {
     "test": "mocha"
